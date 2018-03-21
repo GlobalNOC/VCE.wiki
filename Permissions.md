@@ -27,7 +27,7 @@ As an administrator it's possible to provision a VLAN in another workgroup's VLA
 
 A user may add, modify, or view all VLANs on interfaces owned by any of its workgroups.
 
-As an interface owner it's possible to provision a VLAN in another workgroup's VLAN range. When this happens the VLAN may be modified by both workgroups.
+As an interface owner it's possible to provision a VLAN in another workgroup's VLAN range. When this happens the VLAN may be modified by both workgroup and owner.
 
 ### Other users
 
