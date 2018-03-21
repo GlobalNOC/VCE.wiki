@@ -21,7 +21,7 @@ Members of the admin workgroup may add, modify, or view all VLANs on all interfa
 
 ### Interface owners
 
-A user may add, modify, or view all VLANs on interfaces owned by any of its workgroups.
+A user may add, modify, or view all VLANs on interfaces owned by any of its workgroups. As an interface owner it is possible to provision a VLAN in another workgroups VLAN range. When this happens the VLAN will be visible to both workgroups, but may only be modified by the interface owner.
 
 ### Other users
 
