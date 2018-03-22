@@ -14,6 +14,8 @@ The `user_type` attribute on the command tag may be used to limit or expand the 
 
 ## VLANs
 
+Modifying a VLAN requires the workgroup have VLAN access on each interface that is added or removed. The admin workgroup may modify the VLAN to include any interfaces.
+
 Deletion of VLANs is restricted to the admin workgroup and the workgroup that created the VLAN.
 
 ### Admins
