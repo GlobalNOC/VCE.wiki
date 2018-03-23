@@ -28,4 +28,4 @@ A workgroup may view all VLANs on interfaces it owns.
 
 ### Other users
 
-Users that are not admins or port owners will be restricted to creating or modifying VLANs within the ranges they have been granted access.
+Users that are not admins or port owners will be restricted to adding, deleting, modifying, and viewing VLANs within the ranges they have been granted access.
