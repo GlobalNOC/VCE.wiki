@@ -14,21 +14,17 @@ The `user_type` attribute on the command tag may be used to limit or expand the 
 
 ## VLANs
 
-Modifying a VLAN requires the workgroup have VLAN access on each interface that is added or removed. The admin workgroup may modify the VLAN to include any interfaces.
-
-Deletion of VLANs is restricted to the admin workgroup and the workgroup that created the VLAN.
+The first workgroup to provision a VLAN becomes the owner of that VLAN until it's deleted. Adding a VLAN requires the workgroup have VLAN access on each interface that is added. Modifying a VLAN requires the workgroup have VLAN access on each interface that is added or removed. Deletion of VLANs is restricted to the workgroup that created the VLAN.
 
 ### Admins
 
-Members of the admin workgroup may add, modify, or delete all VLANs on all interfaces.
+Members of the admin workgroup may add, delete, modify, and view all VLANs on all interfaces.
 
 As an administrator, it's possible to provision a VLAN in another workgroup's VLAN range. When this happens the VLAN may be modified by both workgroup and administrator, however only administrators may delete it.
 
 ### Interface owners
 
-A workgroup may add, modify, or delete all VLANs on interfaces it owns. In order to delete an entire VLAN, the workgroup must own all associated interfaces.
-
-As an interface owner, it's possible to provision a VLAN in another workgroup's VLAN range. When this happens the VLAN may be modified by both workgroup and owner.
+A workgroup may view all VLANs on interfaces it owns.
 
 ### Other users
 
