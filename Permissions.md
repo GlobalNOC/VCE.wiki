@@ -22,7 +22,7 @@ Deletion of VLANs is restricted to the admin workgroup and the workgroup that cr
 
 Members of the admin workgroup may add, modify, or delete all VLANs on all interfaces.
 
-As an administrator, it's possible to provision a VLAN in another workgroup's VLAN range. When this happens the VLAN may be modified by both workgroup and administrator.
+As an administrator, it's possible to provision a VLAN in another workgroup's VLAN range. When this happens the VLAN may be modified by both workgroup and administrator, however only administrators may delete it.
 
 ### Interface owners
 
