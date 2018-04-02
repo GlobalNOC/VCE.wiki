@@ -1,4 +1,4 @@
-## Release workflow
+## Workflow
 
 - Update [version number](https://semver.org/) in `vce.spec` and `lib/VCE.pm`
 - Create a pull request including the new version number in the commit subject
