@@ -1,15 +1,15 @@
 ## Specifications
 
 ### System Requirements
-* 1 CPU for general system and an additional CPU for each switch to be connected to VCE
-* 1G of memory for general system / cache and 100MB of memory for each switch connected to VCE
+* 1 CPU for general system and an additional 0.5 CPU for each switch to be connected to VCE
+* 1G of memory for general system / cache and 200MB of memory for each switch connected to VCE
 * Disk usage (excluding base OS) 5G of space for the installation / configuration, depending on how long you want to keep the logs, each switch process will create approximately 2MB/day for logs
 
 ** Additional tools / authentication may require additional resources, please review any additional tools / applications you will install on the VCE server to verify they will fit in these system requirements.
 
 Ex. for a 3 switch VCE instance and 2 days of logs:
-4 CPUs
-1.5G of memory
+3 CPUs
+1.6G of memory
 additional 6G of disk space for the installation and logs
 
 ## Network Access / Firewall
