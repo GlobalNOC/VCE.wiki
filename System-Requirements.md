@@ -1,9 +1,9 @@
 ## Specifications
 
 ## OS / Package Requirements
-RedHat/CentOS7 
-EPEL Repository (https://fedoraproject.org/wiki/EPEL)
-GRNOC OpenSource Repository (coming soon)
+* RedHat/CentOS7 
+* EPEL Repository (https://fedoraproject.org/wiki/EPEL)
+* GRNOC OpenSource Repository (coming soon)
 
 ### System Requirements
 * 1 CPU for general system and an additional 0.5 CPU for each switch to be connected to VCE
