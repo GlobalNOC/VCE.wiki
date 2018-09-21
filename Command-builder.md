@@ -12,17 +12,11 @@ command string.
 
 The `interfaces` tab may use:
 
-- **interface**: `show interface {{ interface }}` >> `show interface et-2/0/0`
+- **port**: `show interface [% port %]` >> `show interface et-2/0/0`
 
 The `vlans` tab may use:
 
-- **tag**: `show vlan {{tag}}` >> `show vlan 300`
-
-The special variable `?` can be used for any command string. This
-variable will allow the user to select from all the aguments listed as
-if `TAB` had be sent on the command line.
-
-- **?** `show vlan {{ ? }}` >> `show vlan {{ ['brief', 'list', ...] }}`
+- **tag**: `show vlan [% vlan_id %]` >> `show vlan 300`
 
 ## Custom variables
 
