@@ -1,14 +1,10 @@
-## Command String
+## Command Template
 
-Define a command string. These are commands that may be run by the user.
-Commands with a role of `interface` will be placed on the interfaces
-tab. Commands with a role of `vlan` will be place on the vlan tab.
-Commands with a role of `switch` will be placed on the switch tab.
+Define a command template. These are commands that may be run by the user. Commands of type `interface` will be placed on the interfaces tab. Commands of type `vlan` will be place on the vlan tab. Commands of type `switch` will be placed on the switch tab.
 
 ### Special variables
 
-Each tab on the commands page have special variables available to your
-command string.
+Each tab on the commands page have special variables available to your command template.
 
 The `interfaces` tab may use:
 
@@ -20,12 +16,12 @@ The `vlans` tab may use:
 
 ## Custom variables
 
-If a command requires an additional argument. A parameter may be defined.
-A parameter may be one of two types, input or option. To define a parameter
-you must provide.
+If a command requires an additional argument. A parameter may be defined. A parameter may be one of two types, input or option. To define a parameter you must provide.
 
 ```
 - name: This is the variable to use in a command string
+  description: Text describing its purpose
+  regex: A regex to validate user input
   type: The input's type, input or option
 ```
 
@@ -36,13 +32,12 @@ An input parameter will take text from the user and be inserted into the command
 Command parameters of type `input` should use a regex similar to the example below:
 
 ```
-- command: `conf t; interface {{ interface }}; tagged {{ tag }}`
+- command: `conf t; interface [% interface %]; tagged [% tag %]`
   parameters:
   - name: tag
-    type: input
+    description: A number between 1-4095
     regex: ^(40[0-9][0-5]|[1-3][0-9][0-9][0-9]|[1-9][0-9][0-9]|[1-9][0-9]|[1-9])$
-    placeholder: 1-4095
-    error: Please input a valid VLAN
+    type: input
 ```
 
 ## option
@@ -53,10 +48,10 @@ An option parameter will present the user with a drop down of selectable options
 Command parameters of type `option` should use a regex similar to the example below:
 
 ```
-- command: `conf t; interface {{ interface }} {{ switch }}`
+- command: `conf t; interface [% interface %]; [% toggle %]`
   parameters:
-  - name: switch
+  - name: toggle
+    description: Desired state of selected interface
+    regex: (enabled|disabled)
     type: option
-    default: enabled
-    options: ['enabled', 'disabled']
 ```
