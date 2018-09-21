@@ -12,7 +12,7 @@ The `interfaces` tab may use:
 
 The `vlans` tab may use:
 
-- **tag**: `show vlan [% vlan_id %]` >> `show vlan 300`
+- **vlan_id**: `show vlan [% vlan_id %]` >> `show vlan 300`
 
 ## Custom variables
 
