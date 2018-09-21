@@ -32,9 +32,9 @@ An input parameter will take text from the user and be inserted into the command
 Command parameters of type `input` should use a regex similar to the example below:
 
 ```
-- command: `conf t; interface [% interface %]; tagged [% tag %]`
+- command: `conf t; interface [% port %]; tagged [% vlan_id %]`
   parameters:
-  - name: tag
+  - name: vlan_id
     description: A number between 1-4095
     regex: ^(40[0-9][0-5]|[1-3][0-9][0-9][0-9]|[1-9][0-9][0-9]|[1-9][0-9]|[1-9])$
     type: input
@@ -48,8 +48,12 @@ An option parameter will present the user with a drop down of selectable options
 Command parameters of type `option` should use a regex similar to the example below:
 
 ```
-- command: `conf t; interface [% interface %]; [% toggle %]`
+- command: `conf t; interface [% port %]; [% toggle %]`
   parameters:
+  - name: port
+    description: A port string
+    regex: (.*)
+    type: input
   - name: toggle
     description: Desired state of selected interface
     regex: (enabled|disabled)
