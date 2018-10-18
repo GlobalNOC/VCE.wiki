@@ -19,31 +19,36 @@ id          username    email            fullname
 2           basic       basic@localhost  basic
 ```
 
-## More complex requests
+### ID of ethernet 15/4 on test-switch.domain.com
+```
+sqlite> select interface.id, interface.name from interface
+   ...> join switch on switch.id=interface.switch_id
+   ...> where switch.name='test-switch.domain.com'
+   ...> and interface.name='ethernet 15/4';
+id          name         
+----------  -------------
+2           ethernet 15/4
+```
 
-### Users owning ethernet 15/4 on test-switch.domain.com
+### ACLs on an interface
+```
+sqlite> select * from acl where interface_id=3 order by low asc;
+id          interface_id  workgroup_id  low         high      
+----------  ------------  ------------  ----------  ----------
+8           3             1             200         300       
+5           3             1             310         500    
+```
 
-1. First get the interface's id.
-    ```
-    sqlite> select interface.id, interface.name from interface
-       ...> join switch on switch.id=interface.switch_id
-       ...> where switch.name='test-switch.domain.com'
-       ...> and interface.name='ethernet 15/4';
-    id          name         
-    ----------  -------------
-    2           ethernet 15/4
-    ```
-
-2. Then use the id to find the interface's workgroup, and select all users in that workgroup.
-    ```
-    sqlite> select user.* from user
-       ...> join user_workgroup on user.id=user_workgroup.user_id
-       ...> join workgroup on workgroup.id=user_workgroup.workgroup_id
-       ...> where workgroup.id=(
-       ...> select workgroup_id from interface where id=2
-       ...> );
-    id          username    email            fullname  
-    ----------  ----------  ---------------  ----------
-    1           basic       basic@localhost  basic     
-    2           admin       admin@localhost  admin
-    ```
+### Owners of an interface
+```
+sqlite> select user.* from user
+   ...> join user_workgroup on user.id=user_workgroup.user_id
+   ...> join workgroup on workgroup.id=user_workgroup.workgroup_id
+   ...> where workgroup.id=(
+   ...> select workgroup_id from interface where id=2
+   ...> );
+id          username    email            fullname  
+----------  ----------  ---------------  ----------
+1           basic       basic@localhost  basic     
+2           admin       admin@localhost  admin
+```
