@@ -3,6 +3,7 @@ Once the VCE is updated to the latest version, please copy files from ```/etc/vc
 Please check the following for the description of each file.
 
 /etc/simp/**simpDataConfig.xml** and /etc/simp/**compDataConfig.xml**:
+
 These files contain redis and rabbitmq configuration for simp-data and simp-comp module. Please refer [GlobalNoc Simp](https://github.com/GlobalNoc/simp) in order to change configuration.
 
 
