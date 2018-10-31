@@ -9,7 +9,7 @@ These files contain redis and rabbitmq configuration for simp-data module. Pleas
 The config file controls collection interval, and the number of workers to use and what to collect.
 
 /etc/simp/**hosts.d/vce-switch.xml**:
-This file contains details like ip of the switch, community it belongs to, version of the switch, name of the switch and the group it belongs to. This file contains example values and needs to be updated with actual switch configurations.
+This file contains details like ip of the switch, community it belongs to, version of the switch, name of the switch and the group it belongs to. It contains example values and needs to be updated with actual switch configurations.
 ```
 <!-- 
     ip: ip of the vce switch
