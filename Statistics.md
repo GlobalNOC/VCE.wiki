@@ -1,4 +1,4 @@
-Once VCE is updated to the latest version, please copy files from ```/etc/vce/simp/``` to ```/etc/simp/``` and update all the config files.
+Once the VCE is updated to the latest version, please copy files from ```/etc/vce/simp/``` to ```/etc/simp/``` and update all the config files.
 
 Please check the following for the description of each file.
 
