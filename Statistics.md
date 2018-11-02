@@ -43,6 +43,6 @@ Assuming that RabbitMQ/database is running on the same host as simp-data, this f
 ### simp-comp
 
 
-The data provided by simp-data is purely technical with OIDs and is not very human-friendly to read. This component takes data and transforms it into a friendly format. There are different types of transformation that could be performed. This is configured in compDataConfig.xml. Copy `/etc/vce/simp/simpDataConfig.xml` to `/etc/simp/simpDataConfig.xml`.
+The data provided by simp-data is purely technical with OIDs and is not very human-friendly to read. This component takes data and transforms it into a friendly format. There are different types of transformation that could be performed. This is configured in compDataConfig.xml. Copy `/etc/vce/simp/simpCompConfig.xml` to `/etc/simp/simpCompConfig.xml`.
 
 This file also contains RabbitMQ and database configuration to make it an independent component in the simp stack.
