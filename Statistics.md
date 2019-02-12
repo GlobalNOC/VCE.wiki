@@ -46,3 +46,8 @@ Assuming that RabbitMQ/database is running on the same host as simp-data, this f
 The data provided by simp-data is purely technical with OIDs and is not very human-friendly to read. This component takes data and transforms it into a friendly format. There are different types of transformation that could be performed. This is configured in compDataConfig.xml. Copy `/etc/vce/simp/simpCompConfig.xml` to `/etc/simp/simpCompConfig.xml`.
 
 This file also contains RabbitMQ and database configuration to make it an independent component in the simp stack.
+
+### switch configuration
+
+The switch from which the data has to be collected, needs to be configured with the composite name and tsds type.
+For this, please copy `/etc/vce/simp/tsds.d` to `/etc/simp`. Once you copy this file, edit `/etc/simp/tsds.d/static.xml` with the appropriate switch name.
