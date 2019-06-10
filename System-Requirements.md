@@ -10,6 +10,13 @@
 * 1G of memory for general system / cache and 200MB of memory for each switch connected to VCE
 * Disk usage (excluding base OS) 5G of space for the installation / configuration, depending on how long you want to keep the logs, each switch process will create approximately 2MB/day for logs
 
+#### Additional Considerations
+VCE uses a few different tools for collecting statistics. You'll want to set aside some resources for these as well.
+
+* Grafana (minimum 256MB ram, 1 cpu)
+* TSDS (...)
+* SIMP (...)
+
 ** Additional tools / authentication may require additional resources, please review any additional tools / applications you will install on the VCE server to verify they will fit in these system requirements.
 
 Ex. for a 3 switch VCE instance and 2 days of logs:
