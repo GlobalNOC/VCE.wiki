@@ -5,12 +5,15 @@
 * EPEL Repository (https://fedoraproject.org/wiki/EPEL)
 * GRNOC OpenSource Repository (coming soon)
 
-### System Requirements
+### Hardware Requirements
+
+#### Base
+
 * 1 CPU for general system and an additional 0.5 CPU for each switch to be connected to VCE
 * 1G of memory for general system / cache and 200MB of memory for each switch connected to VCE
 * Disk usage (excluding base OS) 5G of space for the installation / configuration, depending on how long you want to keep the logs, each switch process will create approximately 2MB/day for logs
 
-VCE uses a few different tools for collecting statistics. You'll want to set aside some resources for these as well.
+#### Statistics
 
 * Grafana (minimum 256MB ram, 1 cpu)
 * Redis (minimum 512MB ram, 1 cpu)
