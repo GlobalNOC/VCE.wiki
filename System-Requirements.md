@@ -22,7 +22,7 @@
 
 Additional tools / authentication may require additional resources, please review any additional tools / applications you will install on the VCE server to verify they will fit in these system requirements.
 
-### Example
+### Examples
 5 switch VCE instance:
 - 8 cpu
 - 4GB ram
