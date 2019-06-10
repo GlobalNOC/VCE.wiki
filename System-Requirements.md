@@ -13,8 +13,9 @@
 VCE uses a few different tools for collecting statistics. You'll want to set aside some resources for these as well.
 
 * Grafana (minimum 256MB ram, 1 cpu)
+* Redis (minimum 512MB ram, 1 cpu)
+* SIMP (minimum 512GB ram, 1 cpu) for every 10 nodes
 * TSDS (minimum 256MB ram, 1 cpu)
-* SIMP (minimum 256MB ram, 1 cpu)
 
 #### Other Considerations
 
