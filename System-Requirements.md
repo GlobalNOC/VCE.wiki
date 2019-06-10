@@ -23,9 +23,14 @@
 Additional tools / authentication may require additional resources, please review any additional tools / applications you will install on the VCE server to verify they will fit in these system requirements.
 
 ### Example
-For a 5 switch VCE instance and 2 days of logs:
+5 switch VCE instance:
 - 8 cpu
 - 4GB ram
+- 6GB disk (installation and logs)
+
+10 switch VCE instance:
+- 10 cpu
+- 5GB ram
 - 6GB disk (installation and logs)
 
 ## Network Access / Firewall
