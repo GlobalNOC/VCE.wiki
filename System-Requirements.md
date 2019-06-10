@@ -22,10 +22,11 @@
 
 Additional tools / authentication may require additional resources, please review any additional tools / applications you will install on the VCE server to verify they will fit in these system requirements.
 
-Ex. for a 3 switch VCE instance and 2 days of logs:
-3 CPUs
-1.6G of memory
-additional 6G of disk space for the installation and logs
+### Example
+For a 3 switch VCE instance and 2 days of logs:
+- 3 CPUs
+- 1.6G of memory
+- additional 6G of disk space for the installation and logs
 
 ## Network Access / Firewall
 Inbound:
