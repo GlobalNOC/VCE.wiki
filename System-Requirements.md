@@ -14,7 +14,7 @@ VCE uses a few different tools for collecting statistics. You'll want to set asi
 
 * Grafana (minimum 256MB ram, 1 cpu)
 * TSDS (minimum 256MB ram, 1 cpu)
-* SIMP (...)
+* SIMP (minimum 256MB ram, 1 cpu)
 
 #### Other Considerations
 
