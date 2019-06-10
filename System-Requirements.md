@@ -17,6 +17,7 @@
 * Redis (minimum 512MB ram, 1 cpu)
 * SIMP (minimum 512MB ram, 1 cpu) for every 10 nodes @ 5m poll interval
 * TSDS (minimum 1GB ram, 2 cpu) for every 450 interfaces @ 5m poll interval
+  * (3KB/day disk per interface) or (1.1MB/year disk per interface) @ 5m poll interval
 
 ### Other Considerations
 
