@@ -14,8 +14,8 @@ VCE uses a few different tools for collecting statistics. You'll want to set asi
 
 * Grafana (minimum 256MB ram, 1 cpu)
 * Redis (minimum 512MB ram, 1 cpu)
-* SIMP (minimum 512MB ram, 1 cpu) for every 10 nodes
-* TSDS (minimum 1GB ram, 2 cpu) for every 10 nodes
+* SIMP (minimum 512MB ram, 1 cpu) for every 10 nodes at 5m poll intervals
+* TSDS (minimum 1GB ram, 2 cpu) for every 450 interfaces at 5m poll intervals
 
 #### Other Considerations
 
