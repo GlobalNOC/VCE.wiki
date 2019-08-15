@@ -33,10 +33,11 @@ community string that your network devices use.<br/> _Note: At this time SNMPv2 
 
 This component is actually very simple and requires no special configuration. 
 1. As stated above, the data collected by simp-poller via SNMP is stored in an in-memory database. The configuration for it is done in simp-data module.
-2. In order to access data collected by simp-poller in the in-memory database, simp-data uses rabbitmq to issue data requests over HTTP. <br/>
+2. In order to access data collected by simp-poller in the in-memory database, simp-data uses rabbitmq to issue data requests over HTTP.
 
-Due to the modularity of simp architecture, RabbitMQ/database running on localhost or some other host can be integrated with the simp stack. This integration is done using the configuration file simpConfigData.xml. Copy `/etc/vce/simp/simpDataConfig.xml` to `/etc/simp/simpDataConfig.xml`. <br/> <br/>
-Assuming that RabbitMQ/database is running on the same host as simp-data, this file contains the default configuration but it will need to be updated if RabbitMQ and simp-data hosts are separate.
+Due to the modularity of simp architecture, RabbitMQ/database running on localhost or some other host can be integrated with the simp stack. This integration is done using the configuration file `/etc/simp/data/config.xml`.
+
+This default configuration assumes that RabbitMQ/database is running on the same host as simp-data with their default configurations, so this will only need updated if RabbitMQ and simp-data hosts are separate or using more advanced configurations.
  
 ### simp-comp
 
