@@ -6,7 +6,51 @@ use the information on this page and the helper configuration files that are loc
 This guide assumes you will be running a dedicated SIMP instance which is only used by VCE. For more
 complex configurations please see the [SIMP](https://github.com/GlobalNoc/simp) repository and its associated documentation.
 
-## Configuration
+## Configuration v1.2.6 and after
+
+There are three components to SIMP. The first is simp-poller; This collects data via SNMP directly from
+your network devices and stores it in an in-memory database. The second is simp-data; This provides a
+web based api into the in-memory database. The third is simp-comp; This transforms data into more useful
+forms and provides it to the user.
+
+### simp-poller
+
+1. The OIDs collected by simp-poller are defined in `/etc/simp/config.xml`. While the default SIMP
+configuration will likely yield you some data, VCE requires a number of OIDs to be collected for its
+graphs to be properly generated. Copy `/etc/vce/simp/config.xml` to `/etc/simp/poller/groups.d/vce.xml` to
+configure the correct OIDs.
+
+2. Once the OIDs for VCE have been configured you must associate these with your VCE hosts. To do this
+you would normally create a configuration file in `/etc/simp/poller/hosts.d/`. Luckily VCE provides a script to
+auto-generate these for you. To enable auto-generation open
+`/etc/cron.d/vce.cron` and uncomment the `vce-simp-generator` line. Be sure to provide the SNMP
+community string that your network devices use.<br/> _Note: At this time SNMPv2 is only supported._
+    ```
+    0 * * * * /usr/bin/vce-simp-generator --community public
+    ```
+
+### simp-data
+
+This component is actually very simple and requires no special configuration. 
+1. As stated above, the data collected by simp-poller via SNMP is stored in an in-memory database. The configuration for it is done in simp-data module.
+2. In order to access data collected by simp-poller in the in-memory database, simp-data uses rabbitmq to issue data requests over HTTP. <br/>
+
+Due to the modularity of simp architecture, RabbitMQ/database running on localhost or some other host can be integrated with the simp stack. This integration is done using the configuration file simpConfigData.xml. Copy `/etc/vce/simp/simpDataConfig.xml` to `/etc/simp/simpDataConfig.xml`. <br/> <br/>
+Assuming that RabbitMQ/database is running on the same host as simp-data, this file contains the default configuration but it will need to be updated if RabbitMQ and simp-data hosts are separate.
+ 
+### simp-comp
+
+
+The data provided by simp-data is purely technical with OIDs and is not very human-friendly to read. This component takes data and transforms it into a friendly format. There are different types of transformation that could be performed. This is configured in compDataConfig.xml. Copy `/etc/vce/simp/simpCompConfig.xml` to `/etc/simp/simpCompConfig.xml`.
+
+This file also contains RabbitMQ and database configuration to make it an independent component in the simp stack.
+
+### switch configuration
+
+The switch from which the data has to be collected, needs to be configured with the composite name and tsds type.
+For this, please copy `/etc/vce/simp/tsds.d` to `/etc/simp`. Once you copy this file, edit `/etc/simp/tsds.d/static.xml` with the appropriate switch name.
+
+## Configuration before v1.2.6
 
 There are three components to SIMP. The first is simp-poller; This collects data via SNMP directly from
 your network devices and stores it in an in-memory database. The second is simp-data; This provides a
