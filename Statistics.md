@@ -1,5 +1,3 @@
-# Statistics
-
 An SNMP poller called [SIMP](https://github.com/GlobalNoc/simp) is included with VCE for collecting network statistics. To configure SIMP, use the information on this page and the helper configuration files that are located in `/etc/vce/simp`.
 
 This guide assumes you will be running a dedicated SIMP instance which is only used by VCE. For more complex configurations please see the [SIMP](https://github.com/GlobalNoc/simp) repository and its associated documentation.
