@@ -41,7 +41,7 @@ This default configuration assumes that RabbitMQ/database is running on the same
 1. The hosts from which the data has to be collected, needs to be linked with the SIMP Composite defined above and its associated TSDS Measurement Type. This configuration is stored in `/etc/simp/tsds/collections.d/`.
 
     Again VCE provides a script to auto-generate this for you; It's the same cron script as above. If you haven't already, edit `/etc/cron.d/vce.cron` and uncomment the `vce-simp-generator` line. Be sure to provide the SNMP community string that your network devices use.
-
+2. Copy `/etc/vce/simp/tsds/config.xml` to `/etc/simp/tsds/config.xml` and change the user and password the web credentials of the VCE **admin** user.
 
 ## Configuration before v1.2.6
 
