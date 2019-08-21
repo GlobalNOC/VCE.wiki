@@ -15,7 +15,7 @@ graphs to be properly generated.
 
 2. Once these OID groups have been configured, you must associate these with your VCE hosts. To do this you would normally create a configuration file in `/etc/simp/poller/hosts.d/`. Luckily VCE provides a script to auto-generate this for you.
 
-    Edit `/etc/cron.d/vce.cron` and uncomment the `vce-simp-generator` line. Be sure to provide the SNMP community string that your network devices use. _Note: At this time SNMPv2 is only supported._
+    Edit `/etc/cron.d/vce_switch_cron` and uncomment the `vce-simp-generator` line. Be sure to provide the SNMP community string that your network devices use. _Note: At this time SNMPv2 is only supported._
     ```
     0 * * * * /usr/bin/vce-simp-generator --community public
     ```
@@ -60,7 +60,7 @@ configure the correct OIDs.
 2. Once the OIDs for VCE have been configured you must associate these with your VCE hosts. To do this
 you would normally create a configuration file in `/etc/simp/hosts.d/`. Luckily VCE provides a script to
 auto-generate these for you. To enable auto-generation open
-`/etc/cron.d/vce.cron` and uncomment the `vce-simp-generator` line. Be sure to provide the SNMP
+`/etc/cron.d/vce_switch_cron` and uncomment the `vce-simp-generator` line. Be sure to provide the SNMP
 community string that your network devices use.<br/> _Note: At this time SNMPv2 is only supported._
     ```
     0 * * * * /usr/bin/vce-simp-generator --community public
