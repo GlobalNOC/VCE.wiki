@@ -34,7 +34,7 @@ This default configuration assumes that RabbitMQ/database is running on the same
 
 1. The data provided by simp-data is purely technical with OIDs and is not very human-friendly to read. This component takes data and transforms it into a friendly format.
 
-    Copy `/etc/vce/simp/comp/composites.d/interfaces.xml` to `/etc/simp/comp/composites.d/interfaces.xml`.
+    Copy `/etc/vce/simp/comp/composites.d/interface.xml` to `/etc/simp/comp/composites.d/interface.xml`.
 
 ### simp-tsds
 
