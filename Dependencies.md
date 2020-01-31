@@ -14,6 +14,8 @@ _time series database for long term storage of network device statistics (based 
 https://github.com/GlobalNOC/tsds-grafana  
 _grafana plugin for visualizing tsds data_
 
+- https://globalnoc.github.io/tsds-grafana/
+
 **globalnoc-grafana**  
 na  
 _adds official grafana rpm repo to server_
