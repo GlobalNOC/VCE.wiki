@@ -1,4 +1,5 @@
 ## Commands
+**Note: Commands are no longer stored in the configuration file. They are instead defined within the database.**
 
 The `user_type` attribute on the command tag may be used to limit or expand the scope of command permissions.
 
