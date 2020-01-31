@@ -8,6 +8,8 @@ _scalable snmp poller to collect network device statistics (based on redis)_
 https://github.com/GlobalNOC/tsds-services  
 _time series database for long term storage of network device statistics (based on mongo)_
 
+- https://docs.globalnoc.iu.edu/software/measurement/tsds/api-details.html
+
 **globalnoc-tsds-datasource**  
 https://github.com/GlobalNOC/tsds-grafana  
 _grafana plugin for visualizing tsds data_
